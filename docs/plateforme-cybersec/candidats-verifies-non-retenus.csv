@@ -1,0 +1,78 @@
+﻿depot;etoiles;langage;licence_github;maintenance;dernier_push;archive;raison_du_non_retenu;date_verification
+0x4m4/hexstrike-ai;13991;Python;MIT;Faible : aucun commit en 90 j, dernier il y a 118 j;2026-08-03;False;"Serveur MCP d'outils offensifs pour agents IA : popularité forte mais dépôt jeune et usage offensif ; non recommandé.";2026-11-29
+Azure/PyRIT;128;-;MIT;Archivé (lecture seule);2026-03-25;True;"Ancien emplacement archivé : le README annonce le déménagement vers microsoft/PyRIT (mesuré le 2026-11-29 : 5 184 étoiles, MIT, non archivé, 1 304 commits depuis le 2026-08-31). Candidat pertinent (évaluation de risques des systèmes d'IA générative) à évaluer dans une passe ultérieure ; non retenu dans ce catalogue faute de fiche complète.";2026-11-29
+ClickHouse/ClickHouse;51235;C++;Apache-2.0;Très actif (46 509 commits en 90 j);2026-11-29;False;Analytique à très grande échelle : phase 4 éventuelle.;2026-11-29
+DependencyTrack/dependency-track;4545;Java;Apache-2.0;Très actif (674 commits en 90 j);2026-11-29;False;Gestion de SBOM (Apache-2.0, très actif) : utile à la chaîne DevSecOps interne.;2026-11-29
+GH05TCREW/pentestagent;3351;Python;MIT;Actif (12 commits en 90 j);2026-11-09;False;Agent offensif autonome : non recommandé sans garde-fous de périmètre démontrés.;2026-11-29
+MISP/MISP;6715;PHP;AGPL-3.0;Très actif (809 commits en 90 j);2026-11-28;False;Partage d'indicateurs (AGPL-3.0).;2026-11-29
+NVIDIA/garak;10233;Python;Apache-2.0;Très actif (251 commits en 90 j);2026-11-25;False;Scanner de vulnérabilités de LLM (Apache-2.0) : utile pour tester l'analyste IA.;2026-11-29
+OJ/gobuster;14364;Go;Apache-2.0;"Actif d'après les PR fusionnées (4 en 90 j) ; commits non retrouvés par la recherche";2026-11-24;False;"Recoupe ffuf ; dernier commit il y a plus de 300 jours.";2026-11-29
+OWASP/ASVS;3830;HTML;CC-BY-SA-4.0;Actif (21 commits en 90 j);2026-11-27;False;Référentiel d'exigences (CC-BY-SA-4.0) : à utiliser pour le plan de test.;2026-11-29
+OWASP/crAPI;1650;Java;Apache-2.0;Actif, cadence faible (2 commit(s) en 90 j);2026-11-09;False;Application d'API volontairement vulnérable : cible de test complémentaire de Juice Shop.;2026-11-29
+OpenCTI-Platform/opencti;10467;TypeScript;NOASSERTION;Très actif (1 269 commits en 90 j);2026-11-29;False;Plateforme de threat intelligence : licence communautaire Apache-2.0 et édition entreprise distincte.;2026-11-29
+PhonePe/mantis;1044;Python;Apache-2.0;Faible : aucun commit en 90 j, dernier il y a 145 j;2026-07-07;False;Aucune activité récente (dernier push il y a plus de 140 jours).;2026-11-29
+PortSwigger/burp-extensions-montoya-api;210;Java;NOASSERTION;Faible : aucun commit en 90 j, dernier il y a 138 j;2026-07-14;False;Licence Burp Suite Professional : non redistribuable.;2026-11-29
+RedHatProductSecurity/cvss;133;Python;LGPL-3.0;Inactif : aucun commit retrouvé sur 365 j, dernier push il y a 482 j;2025-08-04;False;Bibliothèque de calcul CVSS (LGPL-3.0) sans activité depuis 482 jours.;2026-11-29
+TheHive-Project/TheHive;3952;Scala;AGPL-3.0;Archivé (lecture seule);2025-07-25;True;"Dépôt archivé : le README annonce la fin de distribution publique des versions 3 et 4 (plus maintenues) ; la génération actuelle du produit n'est pas diffusée par ce dépôt.";2026-11-29
+achillean/shodan-python;3528;Python;NOASSERTION;Inactif : aucun commit retrouvé sur 365 j, dernier push il y a 846 j;2024-08-05;False;"SDK sans activité depuis 2024 ; licence non reconnue par GitHub.";2026-11-29
+anchore/grype;13371;Go;Apache-2.0;Très actif (139 commits en 90 j);2026-11-27;False;Recoupe trivy.;2026-11-29
+anchore/syft;9990;Go;Apache-2.0;Très actif (201 commits en 90 j);2026-11-27;False;Génération de SBOM : chaîne de livraison.;2026-11-29
+andresriancho/w3af;4914;Python;NONE;Inactif : aucun commit retrouvé sur 365 j, dernier push il y a 1376 j;2023-02-22;False;Aucune activité depuis plus de trois ans.;2026-11-29
+apache/age;4958;C;Apache-2.0;Actif (23 commits en 90 j);2026-11-23;False;Extension graphe pour PostgreSQL : à étudier.;2026-11-29
+apache/casbin;20517;Go;Apache-2.0;Très actif (44 commits en 90 j);2026-11-25;False;"Bibliothèque d'autorisation : recoupe OPA ; le dépôt a changé d'organisation (casbin/casbin vers apache/casbin).";2026-11-29
+argoproj/argo-workflows;17126;Go;Apache-2.0;Très actif (405 commits en 90 j);2026-11-29;False;Workflows Kubernetes natifs (Apache-2.0) : recoupe Temporal.;2026-11-29
+blechschmidt/massdns;3672;C;GPL-3.0;Actif, cadence faible (2 commit(s) en 90 j);2026-09-27;False;Résolveur DNS massif, usage de niche.;2026-11-29
+bridgecrewio/checkov;9182;Python;Apache-2.0;Très actif (72 commits en 90 j);2026-11-29;False;Analyse d'infrastructure as code : module cloud futur.;2026-11-29
+cedar-policy/cedar;1910;Rust;Apache-2.0;Très actif (112 commits en 90 j);2026-11-27;False;Langage de politiques d'autorisation : alternative sérieuse à OPA, à comparer.;2026-11-29
+censys/cencli;35;Go;Apache-2.0;Actif (18 commits en 90 j);2026-11-24;False;"CLI officiel de la Plateforme Censys ; à considérer avec le SDK.";2026-11-29
+censys/censys-python;470;Python;Apache-2.0;Faible : aucun commit en 90 j, dernier il y a 93 j;2026-10-26;False;"SDK historique : API Search v1/v2 annoncées comme dépréciées (README) ; remplacé par censys-sdk-python.";2026-11-29
+cloudquery/cloudquery;6564;Go;MPL-2.0;Très actif (491 commits en 90 j);2026-11-28;False;Inventaire d'actifs cloud (MPL-2.0, très actif) : hors périmètre initial, à étudier pour la phase 3.;2026-11-29
+dagster-io/dagster;16490;Python;Apache-2.0;Très actif (348 commits en 90 j);2026-11-25;False;Orchestrateur de données (Apache-2.0) : recoupe Prefect et Airflow.;2026-11-29
+epi052/feroxbuster;8207;Rust;MIT;Actif (20 commits en 90 j);2026-11-12;False;Recoupe ffuf.;2026-11-29
+falcosecurity/falco;9627;C++;Apache-2.0;Très actif (87 commits en 90 j);2026-11-23;False;Détection d'exécution pour conteneurs : durcissement de la plateforme, phase 4.;2026-11-29
+future-architect/vuls;12371;Go;GPL-3.0;Actif (29 commits en 90 j);2026-11-27;False;Scanner sans agent pour systèmes Linux (GPL-3.0) : hors cœur de reconnaissance externe.;2026-11-29
+google/osv-scanner;11656;Go;Apache-2.0;Très actif (167 commits en 90 j);2026-11-28;False;Analyse de dépendances (Apache-2.0) : à ajouter à la chaîne DevSecOps interne, recoupe trivy.;2026-11-29
+google/osv.dev;3097;Go;Apache-2.0;Très actif (414 commits en 90 j);2026-11-26;False;Base et service de triage OSV : source de données, pas une brique.;2026-11-29
+gotenberg/gotenberg;13676;Go;MIT;Très actif (368 commits en 90 j);2026-11-27;False;Service PDF (MIT) : alternative à WeasyPrint.;2026-11-29
+greenbone/gsa;271;TypeScript;AGPL-3.0;Très actif (512 commits en 90 j);2026-11-27;False;Interface web de Greenbone (AGPL-3.0) : non nécessaire si on pilote gvmd par API.;2026-11-29
+hatchet-dev/hatchet;8369;Go;MIT;Très actif (546 commits en 90 j);2026-11-27;False;Files de tâches durables (MIT) : alternative à étudier face à Temporal.;2026-11-29
+hibiken/asynq;13860;Go;MIT;Actif, cadence faible (7 commit(s) en 90 j);2026-11-11;False;File de tâches Go sur Redis : alternative légère.;2026-11-29
+ipa-lab/hackingBuddyGPT;1352;Python;MIT;Actif, cadence faible (6 commit(s) en 90 j);2026-10-24;False;Agent offensif de recherche, peu actif.;2026-11-29
+jeremylong/DependencyCheck;56;Java;Apache-2.0;Archivé (lecture seule);2025-09-27;True;"Ancien emplacement archivé : le README annonce le déménagement vers dependency-check/DependencyCheck (mesuré le 2026-11-29 : 7 797 étoiles, Apache-2.0, non archivé, dernier commit 2026-11-29). Candidat pertinent (analyse de composition logicielle) à évaluer dans une passe ultérieure ; non retenu dans ce catalogue faute de fiche complète.";2026-11-29
+kata-containers/kata-containers;9237;Rust;Apache-2.0;Très actif (954 commits en 90 j);2026-11-27;False;Conteneurs en micro-VM : alternative à Firecracker.;2026-11-29
+langfuse/langfuse;37972;TypeScript;NOASSERTION;Très actif (2 684 commits en 90 j);2026-11-29;False;Observabilité LLM : cœur MIT avec répertoires entreprise sous licence séparée (texte lu).;2026-11-29
+lanmaster53/recon-ng;6074;Python;GPL-3.0;Actif, cadence faible (1 commit(s) en 90 j);2026-10-05;False;"Recoupe theHarvester et BBOT ; très faible activité sur la branche par défaut.";2026-11-29
+lissy93/web-check;35676;TypeScript;MIT;Très actif (169 commits en 90 j);2026-11-23;False;Outil web d'analyse de site (MIT, très actif) : utile en démonstration, pas une brique de plateforme.;2026-11-29
+mitre-attack/attack-navigator;2519;TypeScript;Apache-2.0;Très actif (49 commits en 90 j);2026-11-17;False;Visualisation de la couverture ATT&CK : utile au reporting.;2026-11-29
+mitre-attack/mitreattack-python;763;HTML;Apache-2.0;Actif (12 commits en 90 j);2026-11-18;False;Bibliothèque de manipulation des données ATT&CK.;2026-11-29
+modelcontextprotocol/modelcontextprotocol;9793;TypeScript;NOASSERTION;Très actif (274 commits en 90 j);2026-11-29;False;Spécification du protocole MCP : à suivre pour les connecteurs d'outils.;2026-11-29
+modelcontextprotocol/python-sdk;25006;Python;MIT;Très actif (66 commits en 90 j);2026-11-17;False;SDK MCP : à évaluer pour exposer les outils à l'analyste IA.;2026-11-29
+natlas/natlas;661;Python;Apache-2.0;Faible : aucun commit en 90 j, dernier il y a 271 j;2026-11-23;False;Aucun commit récent sur la branche par défaut (dernier il y a 271 jours).;2026-11-29
+nats-io/nats-server;21220;Go;Apache-2.0;Très actif (767 commits en 90 j);2026-11-27;False;Messagerie (Apache-2.0) : à considérer si l'architecture devient événementielle.;2026-11-29
+nccgroup/ScoutSuite;7889;Python;GPL-2.0;Inactif : aucun commit retrouvé sur 365 j, dernier push il y a 432 j;2025-09-23;False;Aucun commit retrouvé sur 365 jours (dernier push il y a 432 jours).;2026-11-29
+neo4j/neo4j;17511;Java;GPL-3.0;Actif (235 commits en 90 j);2026-11-23;False;Base de graphes (GPL-3.0) : à étudier pour les relations d'actifs.;2026-11-29
+opencve/opencve;2994;Python;NOASSERTION;Très actif (30 commits en 90 j);2026-11-28;False;Plateforme d'intelligence CVE : licence non reconnue par GitHub, recoupe notre corrélation interne.;2026-11-29
+ory/kratos;14008;Go;Apache-2.0;Faible : aucun commit en 90 j, dernier il y a 123 j;2026-07-29;False;Aucun commit retrouvé sur 90 jours, dernier il y a 123 jours.;2026-11-29
+ossf/scorecard;5880;Go;Apache-2.0;Très actif (149 commits en 90 j);2026-11-27;False;Évaluation de la santé des dépendances : utile pour valider les choix de ce catalogue.;2026-11-29
+projectdiscovery/asnmap;1157;Go;MIT;Très actif (47 commits en 90 j);2026-11-26;False;Complément de l'écosystème ProjectDiscovery, à ajouter selon les besoins.;2026-11-29
+projectdiscovery/cdncheck;1001;Go;MIT;Très actif (70 commits en 90 j);2026-11-26;False;Complément de l'écosystème ProjectDiscovery, à ajouter selon les besoins.;2026-11-29
+projectdiscovery/dnsx;2933;Go;MIT;Très actif (32 commits en 90 j);2026-11-28;False;Complément de l'écosystème ProjectDiscovery, à ajouter selon les besoins.;2026-11-29
+projectdiscovery/interactsh;4674;Go;MIT;Très actif (36 commits en 90 j);2026-11-26;False;Détection d'interactions hors bande : utile aux tests applicatifs, phase 2.;2026-11-29
+projectdiscovery/tlsx;1169;Go;MIT;Très actif (57 commits en 90 j);2026-11-26;False;Complément de l'écosystème ProjectDiscovery, à ajouter selon les besoins (recoupe testssl.sh).;2026-11-29
+projectdiscovery/wappalyzergo;1140;Go;MIT;Très actif (37 commits en 90 j);2026-11-29;False;Bibliothèque de détection de technologies, déjà utilisée par httpx.;2026-11-29
+promptfoo/promptfoo;27806;TypeScript;MIT;Très actif (1 327 commits en 90 j);2026-11-29;False;Évaluation et red teaming de prompts (MIT) : utile à l'assurance qualité de l'analyste IA.;2026-11-29
+prowler-cloud/prowler;15345;Python;Apache-2.0;Très actif (476 commits en 90 j);2026-11-27;False;Audit de sécurité cloud (Apache-2.0, très actif) : module cloud des phases 3 et 4.;2026-11-29
+pydantic/pydantic-ai;21445;Python;MIT;Très actif (3 204 commits en 90 j);2026-11-29;False;Framework d'agents Python (MIT) : alternative à LangGraph.;2026-11-29
+riverqueue/river;5956;Go;MPL-2.0;Très actif (192 commits en 90 j);2026-11-14;False;File de tâches Go sur PostgreSQL (MPL-2.0) : alternative minimaliste.;2026-11-29
+sigstore/cosign;6487;Go;Apache-2.0;Très actif (112 commits en 90 j);2026-11-25;False;Signature d'images : chaîne de livraison.;2026-11-29
+timescale/timescaledb;23907;C;NOASSERTION;Très actif (376 commits en 90 j);2026-11-29;False;Extension de séries temporelles de PostgreSQL : inutile avant des volumes élevés.;2026-11-29
+urbanadventurer/WhatWeb;7035;Ruby;GPL-2.0;Faible : aucun commit en 90 j, dernier il y a 240 j;2026-04-02;False;"Aucun commit récent ; fonction recoupée par httpx.";2026-11-29
+valkey-io/valkey;27922;C;BSD-3-Clause;Très actif (400 commits en 90 j);2026-11-29;False;Fork BSD-3-Clause de Redis : alternative de licence, à préférer si Redis 8 pose problème.;2026-11-29
+vulnersCom/nmap-vulners;3529;Lua;NOASSERTION;Actif, cadence faible (7 commit(s) en 90 j);2026-11-23;False;"Script NSE tiers ; fonction recoupée par nuclei et par la corrélation CVE interne.";2026-11-29
+wazuh/wazuh;17959;C++;NOASSERTION;Très actif (4 747 commits en 90 j);2026-11-28;False;"Plateforme SIEM/XDR : côté défense ; licence multiple à lire.";2026-11-29
+wpscanteam/wpscan;9874;Ruby;NOASSERTION;Actif (15 commits en 90 j);2026-11-27;False;Sa licence exige une licence commerciale pour tout usage de commercialisation (texte lu).;2026-11-29
+yyhuni/lunafox;73;Go;NOASSERTION;Très actif (278 commits en 90 j);2026-11-01;False;"Dépôt créé le 2026-08-29 ; 73 étoiles ; licence GPL-3.0-only pour le runtime et le moteur d'après son texte : trop récent pour un choix.";2026-11-29
+yyhuni/xingrin;677;TypeScript;MIT;Actif, cadence faible (2 commit(s) en 90 j);2026-09-21;False;Le README annonce un successeur (yyhuni/lunafox, jeune, 73 étoiles) : projet en transition.;2026-11-29
+zitadel/zitadel;15675;Go;AGPL-3.0;Très actif (111 commits en 90 j);2026-11-28;False;Gestion d'identité (AGPL-3.0) : alternative à Keycloak, licence plus contraignante.;2026-11-29
+zmap/zgrab2;2219;Go;NOASSERTION;Actif (20 commits en 90 j);2026-10-22;False;"Sondage applicatif à grande échelle ; à reconsidérer en phase 3 (licence Apache-2.0 avec composants Go et BoringSSL sous leurs licences).";2026-11-29
+zmap/zmap;6440;C;Apache-2.0;Actif, cadence faible (7 commit(s) en 90 j);2026-11-21;False;"Scan à l'échelle d'Internet orienté recherche ; hors périmètre d'un MVP.";2026-11-29
